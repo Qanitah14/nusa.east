@@ -5,17 +5,18 @@
   "use strict";
 
   const selector = [
-    'input[type="tel"]',
-    'input[data-numeric-only]',
-    'input[name*="phone" i]',
-    'input[id*="phone" i]',
-    'input[name*="whatsapp" i]',
-    'input[id*="whatsapp" i]',
-    'input[name*="age" i]',
-    'input[id*="age" i]',
-    'input[name*="umur" i]',
-    'input[id*="umur" i]'
-  ].join(",");
+  'input[type="tel"]',
+  'input[data-numeric-only]',
+  'input[name*="phone" i]',
+  'input[id*="phone" i]',
+  'input[name*="whatsapp" i]',
+  'input[id*="whatsapp" i]',
+  'input[name*="age" i]',
+  'input[id*="age" i]',
+  'input[name*="umur" i]',
+  'input[id*="umur" i]',
+  'input#brandTarget'
+].join(",");
 
   function normalize(input) {
     const before = input.value;
